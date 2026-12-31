@@ -1,0 +1,15 @@
+{
+  "event_id": "example-event-id",
+  "event_type": "conversion.pending",
+  "occurred_at": "2026-01-01T00:00:00Z",
+  "provider": "example-provider",
+  "user_reference": "example-user-reference",
+  "offer_reference": "example-offer-reference",
+  "transaction_reference": "example-transaction-reference",
+  "amount": {
+    "value": "0.00",
+    "currency": "USD"
+  },
+  "status": "pending",
+  "metadata": {}
+}
